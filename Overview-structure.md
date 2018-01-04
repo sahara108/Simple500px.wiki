@@ -1,4 +1,4 @@
-Welcome to the Lazada500px wiki!
+Welcome to the Demo500px wiki!
 This page guide through the architecture of the project.
 
 # Quick look
